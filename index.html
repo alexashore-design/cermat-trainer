@@ -169,13 +169,13 @@
 <script>
 const DEFAULT_STATE = {
   ducats: 0, streak: 0, lastDay: null,
-  history: [], // {taskId, topic, ok, errorType, userAnswer, aiNote, ts}
+  history: [],
   rewards: [
     {id: 'r1', title: '+30 минут игрового времени', cost: 150},
     {id: 'r2', title: 'Выбор фильма / пиццы на выходные', cost: 300},
     {id: 'r3', title: 'Крупный приз (по договорённости)', cost: 1000}
   ],
-  requests: [], // {title, cost, ts}
+  requests: [],
   pin: '1234'
 };
 
@@ -256,7 +256,6 @@ function startTopic(topicKey) {
 }
 
 function startSmartSession() {
-  // Prioritize topics with lowest accuracy or unattempted
   const stats = {};
   state.history.forEach(h => {
     if (!stats[h.topic]) stats[h.topic] = {ok:0, tot:0};
@@ -308,7 +307,7 @@ function updateStreak() {
 function scheduleClone(task) {
   const clone = allTasks.find(t => t.group_id === task.group_id && t.id !== task.id);
   if (clone && !queue.some(q => q.id === clone.id)) {
-    queue.unshift(clone); // Put clone next for reinforcement
+    queue.unshift(clone);
   }
 }
 
@@ -327,29 +326,23 @@ function checkAnswer() {
     state.history.push({ taskId: currentTask.id, topic: currentTask.topic, ok: true, errorType: null, userAnswer: val, ts: Date.now() });
     saveState();
     fb.classList.add('fb-ok');
-    fb.textContent = `✅ Верно! +${reward} 🪙 дукатов.
-
-${currentTask.explanation_ru}`;
+    fb.textContent = `✅ Верно! +${reward} 🪙 дукатов.\n\n${currentTask.explanation_ru}`;
     document.getElementById('btn-next').classList.remove('hidden');
     document.getElementById('error-reason-box').classList.add('hidden');
   } else {
     fb.classList.add('fb-err');
     const trap = currentTask.trap_answers && currentTask.trap_answers[val];
     if (trap) {
-      fb.textContent = `⚠️ Попался в ловушку CERMAT!
-${trap.msg}
-
-Попробуй ещё раз или нажми «Не знаю, как решать».`;
+      fb.textContent = `⚠️ Попался в ловушку CERMAT!\n${trap.msg}\n\nПопробуй ещё раз или нажми «Не знаю, как решать».`;
       state.history.push({ taskId: currentTask.id, topic: currentTask.topic, ok: false, errorType: trap.type, userAnswer: val, ts: Date.now() });
       saveState();
       scheduleClone(currentTask);
     } else {
-      fb.textContent = `❌ Пока неверно. Проверь расчёты и попробуй ещё раз!`;
+      fb.textContent = '❌ Пока неверно. Проверь расчёты и попробуй ещё раз!';
       if (attempts >= 2) {
         document.getElementById('error-reason-box').classList.remove('hidden');
       }
     }
-    // Show AI photo check automatically if online & API key is configured
     if (navigator.onLine && localStorage.getItem('cermat5_api_key')) {
       document.getElementById('btn-ai-photo').classList.remove('hidden');
     }
@@ -367,12 +360,7 @@ function giveUp() {
   const fb = document.getElementById('feedback-box');
   fb.classList.remove('hidden', 'fb-ok');
   fb.classList.add('fb-err');
-  fb.textContent = `Правильный ответ: ${currentTask.answer} ${currentTask.unit || ''}
-
-Разбор:
-${currentTask.explanation_ru}
-
-(Мы добавили похожую задачу на закрепление!)`;
+  fb.textContent = `Правильный ответ: ${currentTask.answer} ${currentTask.unit || ''}\n\nРазбор:\n${currentTask.explanation_ru}\n\n(Мы добавили похожую задачу на закрепление!)`;
   state.history.push({ taskId: currentTask.id, topic: currentTask.topic, ok: false, errorType: 'strategy', userAnswer: '—', ts: Date.now() });
   saveState();
   scheduleClone(currentTask);
@@ -411,8 +399,7 @@ async function analyzeDraftPhoto(event) {
       });
       const data = await resp.json();
       const text = data.candidates?.[0]?.content?.parts?.[0]?.text || 'Не удалось распознать черновик. Попробуй сфотографировать чётче.';
-      fb.textContent = '🤖 Разбор черновика:
-' + text;
+      fb.textContent = '🤖 Разбор черновика:\n' + text;
     } catch (e) {
       fb.textContent = 'Не удалось связаться с AI (возможно, кончился бесплатный лимит или пропал интернет). Используй подсказку!';
     }
@@ -420,7 +407,6 @@ async function analyzeDraftPhoto(event) {
   reader.readAsDataURL(file);
 }
 
-// SHOP
 function showShop() {
   hideAll();
   document.getElementById('screen-shop').classList.remove('hidden');
@@ -443,7 +429,6 @@ function buyReward(id) {
   showShop();
 }
 
-// PARENT MODE
 function openParentPrompt() {
   const pin = prompt('Введите PIN-код родителя (по умолчанию 1234):');
   if (pin === state.pin) {
