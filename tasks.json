@@ -1,0 +1,395 @@
+[
+  {
+    "id": "t01",
+    "topic": "arithmetic_units",
+    "topic_ru": "Вычисления и единицы",
+    "group_id": "units_pool",
+    "is_boss": false,
+    "task_cz": "Plavec uplave v bazénu rovnoměrným tempem 2 kilometry za 40 minut.\nVypočtěte, za kolik minut uplave plavec tímto tempem celkem 6 padesátimetrových bazénů.",
+    "task_ru": "Пловец проплывает в бассейне в равномерном темпе 2 километра за 40 минут. Вычислите, за сколько минут он проплывёт в этом темпе всего 6 пятидесятиметровых бассейнов.",
+    "answer": "6",
+    "unit": "minut",
+    "trap_answers": {
+      "300": {
+        "type": "language",
+        "msg": "300 — это расстояние в метрах (6 × 50 м), а в задаче спрашивают время в минутах!"
+      },
+      "12": {
+        "type": "calculation",
+        "msg": "Проверь деление: 2000 м за 40 минут — это 50 м за 1 минуту."
+      }
+    },
+    "hint_ru": "Сначала переведи 2 километра в метры и узнай, сколько метров пловец проплывает за 1 минуту.",
+    "explanation_ru": "1) 2 км = 2 000 м.\n2) За 1 минуту пловец проплывает: 2 000 : 40 = 50 м (ровно один бассейн!).\n3) 6 бассейнов по 50 м он проплывёт за 6 минут.\nЛовушка CERMAT: разные единицы измерения (км и м) и скрытое число «padesátimetrových» словами."
+  },
+  {
+    "id": "t02",
+    "topic": "arithmetic_units",
+    "topic_ru": "Вычисления и единицы",
+    "group_id": "units_pool",
+    "is_boss": false,
+    "task_cz": "Běžec uběhne rovnoměrným tempem 3 kilometry za 15 minut.\nVypočtěte, za kolik minut uběhne tímto tempem celkem 4 stometrové úseky.",
+    "task_ru": "Бегун пробегает в равномерном темпе 3 километра за 15 минут. Вычислите, за сколько минут он пробежит 4 стометровых участка.",
+    "answer": "2",
+    "unit": "minut",
+    "trap_answers": {
+      "400": {
+        "type": "language",
+        "msg": "400 — это метры (4 × 100 м), а нужно найти минуты!"
+      },
+      "200": {
+        "type": "language",
+        "msg": "200 м — это скорость за 1 минуту, а всего нужно пробежать 400 м."
+      }
+    },
+    "hint_ru": "Переведи 3 км в метры и найди, сколько метров бегун пробегает за 1 минуту.",
+    "explanation_ru": "1) 3 км = 3 000 м.\n2) За 1 минуту бегун пробегает: 3 000 : 15 = 200 м.\n3) 4 участка по 100 м = 400 м.\n4) 400 : 200 = 2 минуты."
+  },
+  {
+    "id": "t03",
+    "topic": "arithmetic_units",
+    "topic_ru": "Вычисления и единицы",
+    "group_id": "units_diff",
+    "is_boss": false,
+    "task_cz": "Vypočtěte, o kolik centimetrů je jedna čtvrtina metru delší než 90 milimetrů.",
+    "task_ru": "Вычислите, на сколько сантиметров одна четверть метра длиннее, чем 90 миллиметров.",
+    "answer": "16",
+    "unit": "cm",
+    "trap_answers": {
+      "160": {
+        "type": "units",
+        "msg": "160 — это в миллиметрах! А в вопросе просят ответ в сантиметрах (o kolik centimetrů)."
+      },
+      "65": {
+        "type": "units",
+        "msg": "Ты вычел миллиметры из сантиметров без перевода! 90 мм = 9 см."
+      }
+    },
+    "hint_ru": "Переведи обе величины в сантиметры: сколько сантиметров в четверти метра и сколько в 90 мм?",
+    "explanation_ru": "1) 1 м = 100 см, значит 1/4 м = 25 см.\n2) 90 мм = 9 см.\n3) 25 - 9 = 16 см.\nЛовушка CERMAT: в одном предложении смешаны метры, миллиметры и сантиметры."
+  },
+  {
+    "id": "t04",
+    "topic": "arithmetic_units",
+    "topic_ru": "Вычисления и единицы",
+    "group_id": "units_diff",
+    "is_boss": false,
+    "task_cz": "Vypočtěte, o kolik gramů je jedna pětina kilogramu těžší než 120 gramů.",
+    "task_ru": "Вычислите, на сколько граммов одна пятая килограмма тяжелее, чем 120 граммов.",
+    "answer": "80",
+    "unit": "g",
+    "trap_answers": {
+      "200": {
+        "type": "language",
+        "msg": "200 г — это одна пятая килограмма. Не забудь вычесть 120 г!"
+      }
+    },
+    "hint_ru": "Вспомни, сколько граммов в 1 килограмме, и раздели на 5.",
+    "explanation_ru": "1) 1 кг = 1 000 г. Одна пятая от 1 000 г = 200 г.\n2) 200 - 120 = 80 г."
+  },
+  {
+    "id": "t05",
+    "topic": "arithmetic_units",
+    "topic_ru": "Вычисления и единицы",
+    "group_id": "order_ops",
+    "is_boss": false,
+    "task_cz": "Vypočtěte:\n200 − (6 + 12 · 5) + 4 =",
+    "task_ru": "Вычислите: 200 − (6 + 12 · 5) + 4",
+    "answer": "138",
+    "unit": "",
+    "trap_answers": {
+      "114": {
+        "type": "calculation",
+        "msg": "Ловушка порядка действий! В скобках сначала умножение (12 · 5), а не сложение (6 + 12)."
+      },
+      "130": {
+        "type": "calculation",
+        "msg": "Внимательно со знаком в конце: + 4 прибавляется к результату вычитания, а не к скобке!"
+      }
+    },
+    "hint_ru": "Сначала выполни умножение внутри скобок, затем сложение в скобках, и только потом действия слева направо.",
+    "explanation_ru": "1) В скобках сначала умножение: 12 · 5 = 60.\n2) Затем сложение в скобках: 6 + 60 = 66.\n3) Слева направо: 200 − 66 = 134.\n4) 134 + 4 = 138."
+  },
+  {
+    "id": "t06",
+    "topic": "fractions_parts",
+    "topic_ru": "Дроби и части целого",
+    "group_id": "base_shift",
+    "is_boss": false,
+    "task_cz": "Filip skákal do dálky. Délka jeho prvního skoku byla 500 cm.\nJeho druhý skok byl o desetinu delší než první a třetí skok byl o desetinu kratší než druhý.\nO kolik cm byl třetí skok kratší než první?",
+    "task_ru": "Филип прыгал в длину. Первый прыжок был 500 см. Второй прыжок был на десятую длиннее первого, а третий — на десятую короче второго. На сколько см третий прыжок короче первого?",
+    "answer": "5",
+    "unit": "cm",
+    "trap_answers": {
+      "0": {
+        "type": "strategy",
+        "msg": "Классическая ловушка CERMAT! «+1/10» и «−1/10» не сокращаются, потому что десятая часть берётся от РАЗНЫХ чисел (сначала от 500, потом от 550)."
+      },
+      "495": {
+        "type": "language",
+        "msg": "495 см — это длина третьего прыжка. А вопрос: НА СКОЛЬКО см он короче первого (500 − 495)?"
+      }
+    },
+    "hint_ru": "Посчитай длину второго прыжка (500 + 1/10 от 500), а потом найди 1/10 уже от НОВОГО числа.",
+    "explanation_ru": "1) 1/10 от 500 см = 50 см. Второй прыжок: 500 + 50 = 550 см.\n2) 1/10 от 550 см = 55 см. Третий прыжок: 550 − 55 = 495 см.\n3) Разница с первым: 500 − 495 = 5 см.\nЛовушка: смена базы при расчёте дроби."
+  },
+  {
+    "id": "t07",
+    "topic": "fractions_parts",
+    "topic_ru": "Дроби и части целого",
+    "group_id": "base_shift",
+    "is_boss": false,
+    "task_cz": "Kniha stála původně 400 Kč.\nNejdříve ji zdražili o pětinu a o měsíc později ji zlevnili o čtvrtinu nové ceny.\nO kolik Kč je výsledná cena nižší než původní cena?",
+    "task_ru": "Книга стоила 400 крон. Сначала её подорожали на пятую часть, а через месяц снизили цену на четверть от новой цены. На сколько крон итоговая цена ниже первоначальной?",
+    "answer": "40",
+    "unit": "Kč",
+    "trap_answers": {
+      "360": {
+        "type": "language",
+        "msg": "360 Kč — это итоговая цена. А вопрос: на сколько она ниже первоначальной (400 − 360)?"
+      },
+      "20": {
+        "type": "strategy",
+        "msg": "Четверть нужно считать от НОВОЙ цены (480 Kč), а не от 400 Kč."
+      }
+    },
+    "hint_ru": "Найди новую цену после подорожания (+1/5 от 400), а затем вычти 1/4 от этой новой цены.",
+    "explanation_ru": "1) 1/5 от 400 = 80 Kč. Новая цена: 400 + 80 = 480 Kč.\n2) 1/4 от 480 = 120 Kč. Итоговая цена: 480 − 120 = 360 Kč.\n3) Разница: 400 − 360 = 40 Kč."
+  },
+  {
+    "id": "t08",
+    "topic": "fractions_parts",
+    "topic_ru": "Дроби и части целого",
+    "group_id": "reverse_fraction",
+    "is_boss": false,
+    "task_cz": "Pozemek má tvar obdélníku, jehož delší strana je o třetinu delší než kratší strana.\nDelší strana pozemku měří 80 m.\nVypočtěte v metrech obvod celého pozemku.",
+    "task_ru": "Участок имеет форму прямоугольника, длинная сторона которого на треть длиннее короткой. Длинная сторона равна 80 м. Вычислите в метрах периметр всего участка.",
+    "answer": "280",
+    "unit": "m",
+    "trap_answers": {
+      "140": {
+        "type": "calculation",
+        "msg": "140 м — это полупериметр (одна длинная + одна короткая). У прямоугольника 4 стороны!"
+      },
+      "60": {
+        "type": "language",
+        "msg": "60 м — это короткая сторона. Теперь найди периметр (obvod) всего прямоугольника!"
+      }
+    },
+    "hint_ru": "Если короткая сторона — это 3 равные части, то длинная (на треть больше) — это 4 такие же части.",
+    "explanation_ru": "1) Короткая сторона = 3 части, длинная = 3 + 1 = 4 части.\n2) 4 части = 80 м ⇒ 1 часть = 20 м.\n3) Короткая сторона = 3 · 20 = 60 м.\n4) Периметр = 2 · (80 + 60) = 280 м.\nЛовушка CERMAT: нельзя просто делить 80 на 3, так как 80 — это уже 4/3."
+  },
+  {
+    "id": "t09",
+    "topic": "fractions_parts",
+    "topic_ru": "Дроби и части целого",
+    "group_id": "reverse_fraction",
+    "is_boss": false,
+    "task_cz": "Stuhu jsme rozstříhali celkem na 28 dílů – kratších a delších.\nKratších dílů bylo o čtvrtinu méně než delších dílů.\nUrčete, kolik bylo delších dílů.",
+    "task_ru": "Ленту разрезали на 28 частей — коротких и длинных. Коротких частей было на четверть меньше, чем длинных. Определите, сколько было длинных частей.",
+    "answer": "16",
+    "unit": "dílů",
+    "trap_answers": {
+      "12": {
+        "type": "language",
+        "msg": "12 — это количество коротких частей, а спрашивают про длинные (delších dílů)!"
+      }
+    },
+    "hint_ru": "Представь длинные куски как 4 доли. Тогда коротких (на четверть меньше) будет 3 доли. Сколько всего долей?",
+    "explanation_ru": "1) Длинные = 4 доли, короткие = 3 доли.\n2) Всего 4 + 3 = 7 долей = 28 кусков.\n3) 1 доля = 28 : 7 = 4 куска.\n4) Длинных кусков: 4 · 4 = 16."
+  },
+  {
+    "id": "t10",
+    "topic": "word_problems",
+    "topic_ru": "Текстовые задачи",
+    "group_id": "parts_sum",
+    "is_boss": false,
+    "task_cz": "Jana, maminka a babička trhaly maliny do stejných hrnků.\nMaminka natrhala dvakrát více než Jana.\nBabička natrhala o polovinu více než Jana.\nPřitom babička natrhala o 3 hrnky méně než maminka.\nKolik hrnků malin natrhaly všechny tři dohromady?",
+    "task_ru": "Яна, мама и бабушка собирали малину в одинаковые кружки. Мама собрала в 2 раза больше Яны. Бабушка — на половину больше Яны. При этом бабушка собрала на 3 кружки меньше мамы. Сколько кружек они собрали все вместе?",
+    "answer": "27",
+    "unit": "hrnků",
+    "trap_answers": {
+      "6": {
+        "type": "language",
+        "msg": "6 кружек собрала Яна, а нужно найти сумму всех троих!"
+      },
+      "12": {
+        "type": "language",
+        "msg": "12 кружек собрала мама, а нужно найти сумму всех троих!"
+      }
+    },
+    "hint_ru": "Чтобы не было дробей, обозначь долю Яны как 2 части. Сколько частей тогда у мамы и сколько у бабушки?",
+    "explanation_ru": "1) Пусть у Яны = 2 части.\n2) Тогда у мамы (в 2 раза больше) = 4 части.\n3) У бабушки (на половину больше Яны) = 2 + 1 = 3 части.\n4) Разница между мамой и бабушкой: 4 − 3 = 1 часть = 3 кружки.\n5) Всего частей: 2 + 4 + 3 = 9 частей ⇒ 9 · 3 = 27 кружек."
+  },
+  {
+    "id": "t11",
+    "topic": "word_problems",
+    "topic_ru": "Текстовые задачи",
+    "group_id": "parts_sum",
+    "is_boss": false,
+    "task_cz": "Ve stanici stojí na třech kolejích tři vlaky.\nDruhý vlak má o 4 vagony více než první vlak a dvakrát méně vagonů než třetí vlak.\nVšechny tři vlaky mají dohromady 44 vagonů.\nKolik vagonů má první vlak?",
+    "task_ru": "На станции стоят три поезда. У второго на 4 вагона больше, чем у первого, и в 2 раза меньше, чем у третьего. У всех трёх поездов вместе 44 вагона. Сколько вагонов у первого поезда?",
+    "answer": "8",
+    "unit": "vagonů",
+    "trap_answers": {
+      "12": {
+        "type": "language",
+        "msg": "12 вагонов у второго поезда, а в вопросе спрашивают про ПЕРВЫЙ!"
+      },
+      "24": {
+        "type": "language",
+        "msg": "24 вагона у третьего поезда, а нужно найти первый!"
+      }
+    },
+    "hint_ru": "Нарисуй отрезки: 1-й = [ ? ], 2-й = [ ? ] + 4, 3-й = два раза по ([ ? ] + 4), то есть 2·[ ? ] + 8.",
+    "explanation_ru": "1) 1-й поезд = 1 часть.\n2) 2-й = 1 часть + 4.\n3) 3-й (вдвое больше 2-го) = 2 части + 8.\n4) Всего: 4 части + 12 = 44 ⇒ 4 части = 32 ⇒ 1 часть = 8 вагонов (у первого поезда)."
+  },
+  {
+    "id": "t12",
+    "topic": "word_problems",
+    "topic_ru": "Текстовые задачи",
+    "group_id": "perimeter_corners",
+    "is_boss": false,
+    "task_cz": "Záhon má tvar obdélníku, jehož délka je čtyřnásobkem jeho šířky. Záhon má obvod 20 m.\nPo obvodu záhonu jsou vysázeny květiny každých 50 cm. Jedna květina je i v každém rohu záhonu.\nO kolik se liší počet květin na delší straně a počet květin na kratší straně?",
+    "task_ru": "Клумба имеет форму прямоугольника, длина которого в 4 раза больше ширины. Периметр клумбы 20 м. По периметру высажены цветы каждые 50 см, причём в каждом углу тоже есть цветок. На сколько отличается число цветов на длинной и короткой сторонах?",
+    "answer": "12",
+    "unit": "květin",
+    "trap_answers": {
+      "11": {
+        "type": "strategy",
+        "msg": "Почти! Проверь, учёл ли ты цветок в обоих углах каждой стороны (+1 к числу промежутков)."
+      },
+      "13": {
+        "type": "strategy",
+        "msg": "Проверь: на длинной стороне 16+1=17 цветов, на короткой 4+1=5 цветов. 17 − 5 = 12."
+      }
+    },
+    "hint_ru": "Сначала найди ширину и длину клумбы в сантиметрах. Помни: если по углам есть цветы, то цветов на 1 больше, чем промежутков!",
+    "explanation_ru": "1) Полупериметр = 10 м. Ширина = 1 часть, длина = 4 части ⇒ 5 частей = 10 м ⇒ ширина = 2 м (200 см), длина = 8 м (800 см).\n2) На длинной стороне: 800 : 50 + 1 = 17 цветов.\n3) На короткой стороне: 200 : 50 + 1 = 5 цветов.\n4) Разница: 17 − 5 = 12 цветов."
+  },
+  {
+    "id": "t13",
+    "topic": "geometry_2d",
+    "topic_ru": "Геометрия 2D и сетка",
+    "group_id": "grid_area",
+    "is_boss": false,
+    "svg": "<svg viewBox=\"0 0 240 180\" width=\"100%\" style=\"max-width:320px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;\">\n  <defs>\n    <pattern id=\"grid\" width=\"30\" height=\"30\" patternUnits=\"userSpaceOnUse\">\n      <path d=\"M 30 0 L 0 0 0 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n    </pattern>\n  </defs>\n  <rect width=\"240\" height=\"180\" fill=\"url(#grid)\" />\n  <polygon points=\"30,150 150,150 90,60\" fill=\"#93c5fd\" fill-opacity=\"0.6\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <text x=\"195\" y=\"25\" font-size=\"12\" fill=\"#334155\" font-family=\"sans-serif\">1 čtvereček</text>\n  <text x=\"195\" y=\"40\" font-size=\"12\" fill=\"#334155\" font-family=\"sans-serif\">= 1 cm²</text>\n</svg>",
+    "task_cz": "Ve čtvercové síti je zakreslen trojúhelník. Každý čtvereček sítě má stranu 1 cm a obsah 1 cm².\nVypočtěte v cm² obsah (plochu) tohoto trojúhelníku.",
+    "task_ru": "На клетчатой сетке нарисован треугольник. Каждая клетка имеет сторону 1 см и площадь 1 см². Вычислите в см² площадь этого треугольника.",
+    "answer": "6",
+    "unit": "cm²",
+    "trap_answers": {
+      "12": {
+        "type": "strategy",
+        "msg": "12 см² — это площадь всего прямоугольника 4×3 вокруг треугольника! Треугольник занимает ровно половину."
+      }
+    },
+    "hint_ru": "Посчитай основание (4 клетки) и высоту (3 клетки), или дострой до прямоугольника 4×3 и вычти два пустых прямоугольных треугольника по бокам.",
+    "explanation_ru": "Основание треугольника = 4 см, высота = 3 см.\nЕсли описать вокруг него прямоугольник 4 × 3 = 12 см², то по бокам останутся два одинаковых прямоугольных треугольника с катетами 2 и 3 (площадь каждого по 3 см²).\n12 − 3 − 3 = 6 см²."
+  },
+  {
+    "id": "t14",
+    "topic": "geometry_2d",
+    "topic_ru": "Геометрия 2D и сетка",
+    "group_id": "rect_split",
+    "is_boss": false,
+    "svg": "<svg viewBox=\"0 0 260 130\" width=\"100%\" style=\"max-width:320px;background:#fff;border-radius:8px;\">\n  <rect x=\"30\" y=\"25\" width=\"75\" height=\"80\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <rect x=\"105\" y=\"25\" width=\"125\" height=\"80\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <text x=\"18\" y=\"118\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">A</text>\n  <text x=\"234\" y=\"118\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">B</text>\n  <text x=\"234\" y=\"22\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">C</text>\n  <text x=\"18\" y=\"22\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">D</text>\n</svg>",
+    "task_cz": "Obdélník ABCD je složen z bílého a šedého obdélníku (viz obrázek).\nObvod velkého obdélníku ABCD je 56 cm a délka strany BC je 8 cm.\nObvod šedého obdélníku je o 10 cm větší než obvod bílého obdélníku.\nVypočtěte v cm obvod šedého obdélníku.",
+    "task_ru": "Прямоугольник ABCD состоит из белого и серого прямоугольников. Периметр большого ABCD равен 56 см, а сторона BC = 8 см. Периметр серого на 10 см больше периметра белого. Вычислите в см периметр серого прямоугольника.",
+    "answer": "41",
+    "unit": "cm",
+    "trap_answers": {
+      "33": {
+        "type": "strategy",
+        "msg": "Ловушка CERMAT! Ты забыл про внутреннюю перегородку (8 см), которая входит в периметр и белого, и серого прямоугольников (+16 см к сумме)!"
+      },
+      "31": {
+        "type": "language",
+        "msg": "31 см — это периметр БЕЛОГО прямоугольника, а спрашивают про СЕРЫЙ!"
+      }
+    },
+    "hint_ru": "Если сложить периметр белого и периметр серого, получится периметр большого ABCD плюс ДВЕ внутренние перегородки по 8 см.",
+    "explanation_ru": "1) Сумма периметров белого и серого: 56 + 8 + 8 = 72 см (внутренняя линия считается дважды!).\n2) Серый на 10 см больше белого: (72 + 10) : 2 = 41 см.\n(Проверка: белый = 31 см, 41 + 31 = 72, 41 − 31 = 10)."
+  },
+  {
+    "id": "t15",
+    "topic": "charts_tables",
+    "topic_ru": "Графики и таблицы",
+    "group_id": "rounding_chart",
+    "is_boss": false,
+    "task_cz": "Lucka si ukládala do kasičky jen dvacetikoruny (mince 20 Kč).\nNa konci března všechny peníze spočítala a celou částku zaokrouhlila na stovky korun.\nVyšlo jí přesně 600 Kč.\nJakou nejvyšší částku mohla mít Lucka v kasičce na konci března?",
+    "task_ru": "Луцка складывала в копилку только монеты по 20 крон. В конце марта она посчитала деньги и округлила сумму до сотен — получилось 600 крон. Какую наибольшую сумму она могла иметь в копилке?",
+    "answer": "640",
+    "unit": "Kč",
+    "trap_answers": {
+      "649": {
+        "type": "language",
+        "msg": "Ловушка CERMAT! В копилке ТОЛЬКО монеты по 20 крон (dvacetikoruny), поэтому сумма должна делиться на 20!"
+      },
+      "650": {
+        "type": "strategy",
+        "msg": "650 при округлении до сотен даёт уже 700, да и на 20 не делится!"
+      }
+    },
+    "hint_ru": "Какие числа при округлении до сотен дают 600? (От 550 до 649). Теперь выбери самое большое из них, которое делится на 20.",
+    "explanation_ru": "1) Чтобы при округлении до сотен получилось 600, сумма должна быть меньше 650.\n2) Так как в копилке только монеты по 20 крон, число должно делиться на 20.\n3) Самое большое такое число меньше 650 — это 640 Kč."
+  },
+  {
+    "id": "t16",
+    "topic": "charts_tables",
+    "topic_ru": "Графики и таблицы",
+    "group_id": "stacked_bar",
+    "is_boss": false,
+    "svg": "<svg viewBox=\"0 0 300 180\" width=\"100%\" style=\"max-width:360px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;\">\n  <line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"140\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n  <line x1=\"40\" y1=\"140\" x2=\"280\" y2=\"140\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n  <!-- Y grid -->\n  <line x1=\"40\" y1=\"110\" x2=\"280\" y2=\"110\" stroke=\"#e2e8f0\" stroke-dasharray=\"3\"/>\n  <line x1=\"40\" y1=\"80\" x2=\"280\" y2=\"80\" stroke=\"#e2e8f0\" stroke-dasharray=\"3\"/>\n  <line x1=\"40\" y1=\"50\" x2=\"280\" y2=\"50\" stroke=\"#e2e8f0\" stroke-dasharray=\"3\"/>\n  <line x1=\"40\" y1=\"20\" x2=\"280\" y2=\"20\" stroke=\"#e2e8f0\" stroke-dasharray=\"3\"/>\n  <text x=\"12\" y=\"144\" font-size=\"11\" fill=\"#475569\">0</text>\n  <text x=\"8\" y=\"114\" font-size=\"11\" fill=\"#475569\">30</text>\n  <text x=\"8\" y=\"84\" font-size=\"11\" fill=\"#475569\">60</text>\n  <text x=\"8\" y=\"54\" font-size=\"11\" fill=\"#475569\">90</text>\n  <text x=\"2\" y=\"24\" font-size=\"11\" fill=\"#475569\">120</text>\n  <!-- Květen: Děti 20 (h=20), Dospělí 60 (h=60) -> total 80 -->\n  <rect x=\"65\" y=\"120\" width=\"35\" height=\"20\" fill=\"#334155\"/>\n  <rect x=\"65\" y=\"60\" width=\"35\" height=\"60\" fill=\"#94a3b8\"/>\n  <text x=\"64\" y=\"158\" font-size=\"11\" fill=\"#0f172a\">Květen</text>\n  <!-- Červen: Děti 30 (h=30), Dospělí 50 (h=50) -> total 80 -->\n  <rect x=\"135\" y=\"110\" width=\"35\" height=\"30\" fill=\"#334155\"/>\n  <rect x=\"135\" y=\"60\" width=\"35\" height=\"50\" fill=\"#94a3b8\"/>\n  <text x=\"133\" y=\"158\" font-size=\"11\" fill=\"#0f172a\">Červen</text>\n  <!-- Červenec: Děti 40 (h=40), Dospělí 80 (h=80) -> total 120 -->\n  <rect x=\"205\" y=\"100\" width=\"35\" height=\"40\" fill=\"#334155\"/>\n  <rect x=\"205\" y=\"20\" width=\"35\" height=\"80\" fill=\"#94a3b8\"/>\n  <text x=\"198\" y=\"158\" font-size=\"11\" fill=\"#0f172a\">Červenec</text>\n  <!-- Legend -->\n  <rect x=\"55\" y=\"5\" width=\"10\" height=\"10\" fill=\"#334155\"/>\n  <text x=\"70\" y=\"14\" font-size=\"10\" fill=\"#0f172a\">Děti (spodní)</text>\n  <rect x=\"155\" y=\"5\" width=\"10\" height=\"10\" fill=\"#94a3b8\"/>\n  <text x=\"170\" y=\"14\" font-size=\"10\" fill=\"#0f172a\">Dospělí (horní)</text>\n</svg>",
+    "task_cz": "Graf udává počet všech návštěvníků muzea (dětí a dospělých) za tři měsíce.\nKolik dospělých celkem navštívilo muzeum za všechny tři měsíce dohromady?",
+    "task_ru": "График показывает общее число посетителей музея (детей и взрослых) за три месяца. Сколько всего взрослых посетило музей за все три месяца?",
+    "answer": "190",
+    "unit": "dospělých",
+    "trap_answers": {
+      "280": {
+        "type": "strategy",
+        "msg": "Ловушка составного графика! 280 — это ВСЕ посетители (дети + взрослые). Чтобы узнать только взрослых, вычитай нижнюю тёмную часть столбца!"
+      }
+    },
+    "hint_ru": "Внимательно смотри на график: верхняя граница столбца — это дети И взрослые вместе. Вычитай нижнюю часть (детей) в каждом месяце.",
+    "explanation_ru": "1) Květen: всего 80, детей 20 ⇒ взрослых 80 − 20 = 60.\n2) Červen: всего 80, детей 30 ⇒ взрослых 80 − 30 = 50.\n3) Červenec: всего 120, детей 40 ⇒ взрослых 120 − 40 = 80.\n4) Итого взрослых: 60 + 50 + 80 = 190."
+  },
+  {
+    "id": "t17",
+    "topic": "logic_boss",
+    "topic_ru": "Логика и Босс-задачи",
+    "group_id": "boss_boxes",
+    "is_boss": true,
+    "task_cz": "V kamionu se převážejí bedny s lahvemi. Do každé bedny se vejdou 3 vrstvy nad sebou, každá vrstva má 4 řady po 5 lahvích.\nK přepravě je připraveno 1 000 lahví. Všechny bedny kromě poslední jsou plné.\nKolik lahví je třeba přidat do poslední bedny, aby byla plná?",
+    "task_ru": "БОСС-ЗАДАЧА: В грузовике везут ящики с бутылками. В каждый ящик помещается 3 слоя, в каждом слое 4 ряда по 5 бутылок. Подготовлено 1 000 бутылок. Все ящики, кроме последнего, полные. Сколько бутылок нужно добавить в последний ящик, чтобы он стал полным?",
+    "answer": "20",
+    "unit": "lahví",
+    "trap_answers": {
+      "40": {
+        "type": "language",
+        "msg": "40 бутылок УЖЕ лежат в последнем ящике (остаток от деления). А спрашивают, сколько нужно ДОБАВИТЬ до полного ящика (60 − 40)!"
+      }
+    },
+    "hint_ru": "Сначала найди вместимость одного ящика (3 · 4 · 5), затем раздели 1 000 с остатком. Помни: остаток — это то, что уже в ящике.",
+    "explanation_ru": "1) В 1 ящике: 3 · 4 · 5 = 60 бутылок.\n2) Делим 1 000 на 60: 1 000 = 16 · 60 + 40 (16 полных ящиков и 40 бутылок в последнем).\n3) Чтобы заполнить последний ящик, нужно добавить: 60 − 40 = 20 бутылок."
+  },
+  {
+    "id": "t18",
+    "topic": "logic_boss",
+    "topic_ru": "Логика и Босс-задачи",
+    "group_id": "boss_tokens",
+    "is_boss": true,
+    "task_cz": "Vědomostní hra má 8 kol. Hráč má na začátku 10 žetonů.\nV každém kole si může koupit otázku za 1 žeton, nebo kolo vynechat (pak žeton neplatí).\nZa správnou odpověď získá 3 žetony, za špatnou 0 žetonů.\nHráč 2 kola vynechal a na 4 otázky odpověděl správně (na ostatní koupené špatně).\nKolik žetonů měl hráč na konci hry?",
+    "task_ru": "БОСС-ЗАДАЧА: В игре 8 раундов. В начале у игрока 10 жетонов. В каждом раунде можно купить вопрос за 1 жетон или пропустить раунд. За верный ответ дают 3 жетона, за неверный — 0. Игрок пропустил 2 раунда и верно ответил на 4 вопроса. Сколько жетонов у него в конце?",
+    "answer": "16",
+    "unit": "žetonů",
+    "trap_answers": {
+      "18": {
+        "type": "strategy",
+        "msg": "Ты забыл вычесть 2 жетона, потраченные на покупку тех 2 вопросов, на которые игрок ответил неверно!"
+      }
+    },
+    "hint_ru": "Посчитай отдельно: сколько всего вопросов он КУПИЛ (потратил жетонов) и сколько жетонов ВЫИГРАЛ за 4 верных ответа.",
+    "explanation_ru": "1) Всего 8 раундов, 2 пропущено ⇒ игрок купил 8 − 2 = 6 вопросов (потратил 6 жетонов).\n2) За 4 верных ответа он получил: 4 · 3 = 12 жетонов.\n3) Итого в конце: 10 − 6 + 12 = 16 жетонов."
+  }
+]
